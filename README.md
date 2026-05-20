@@ -17,16 +17,17 @@ URC2026で使用する回路の保管リポジトリです.
 ```text
 ./
 ├── boards/
-│   │   ├── layer1/
-│   │   ├── layer2/
-│   │   ├── layer3/
-│   │   └── layer4/
+│   │   ├── power_bord_V2/
+│   │   ├── robomasboards_URC2027/
+│   │   ├── exa/
+│   │   └── exa/
 │   └── libs/
 ├── software/
 │   ├── layer1/
 │   ├── layer2/
 │   ├── layer3/
 │   ├── layer4/
+│   ├── 定義.md
 │   └── specs/
 │       ├── canfd-frames.yaml    # CAN-FDフレーム定義（ID/DLC/信号配置）
 │       ├── canfd-network.yaml   # ネットワーク定義（ノード/ビットレート）
