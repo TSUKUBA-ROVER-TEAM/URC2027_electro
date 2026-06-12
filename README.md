@@ -33,5 +33,6 @@ URC2026で使用する回路の保管リポジトリです.
 │       ├── canfd-network.yaml   # ネットワーク定義（ノード/ビットレート）
 │       └── canfd-timeouts.yaml  # 監視周期・タイムアウト条件
 ├── tools/
+├── test/
 └── README.md
 ```
