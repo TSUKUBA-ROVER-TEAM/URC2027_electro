@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TRT")(type "KiCad")(uri "${KIPRJMOD}/TRT.kicad_sym")(options "")(descr "T.R.T の自作シンボル"))
+)

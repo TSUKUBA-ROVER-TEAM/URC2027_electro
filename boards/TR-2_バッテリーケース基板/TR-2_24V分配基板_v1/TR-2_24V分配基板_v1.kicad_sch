@@ -1,0 +1,2969 @@
+(kicad_sch (version 20250114) (generator "eeschema") (generator_version "9.0")
+(uuid "37f472d5-c98a-54fa-9a2d-eb6dbe44d69c") (paper "A3")
+(title_block (title "TR-2_24V分配基板") (date "2026-11-18") (rev "v1"))
+(lib_symbols
+(symbol "Connector_Generic:Conn_01x02"
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "J"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "Conn_01x02"
+			(at 0 -5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "connector"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Connector*:*_1x??_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Conn_01x02_1_1"
+			(rectangle
+				(start -1.27 1.27)
+				(end 1.27 -3.81)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+			(rectangle
+				(start -1.27 0.127)
+				(end 0 -0.127)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start -1.27 -2.413)
+				(end 0 -2.667)
+				(stroke
+					(width 0.1524)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(pin passive line
+				(at -5.08 0 0)
+				(length 3.81)
+				(name "Pin_1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -5.08 -2.54 0)
+				(length 3.81)
+				(name "Pin_2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Power_Management:LM74700"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "U"
+			(at -9.525 -8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LM74700"
+			(at 7.62 -8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at -9.525 -8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/gpn/LM74700-Q1"
+			(at -9.525 -8.89 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Low Iq reverse battery protection ideal diode controller, SOT-23-6"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "ideal-diode or-ing"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SOT?23*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "LM74700_0_1"
+			(rectangle
+				(start -10.16 7.62)
+				(end 10.16 -7.62)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "LM74700_1_1"
+			(pin passive line
+				(at -12.7 -2.54 0)
+				(length 2.54)
+				(name "VCAP"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at -12.7 -5.08 0)
+				(length 2.54)
+				(name "EN"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at -7.62 10.16 270)
+				(length 2.54)
+				(name "ANODE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "6"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin output line
+				(at 0 10.16 270)
+				(length 2.54)
+				(name "GATE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "5"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 0 -10.16 90)
+				(length 2.54)
+				(name "GND"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin input line
+				(at 7.62 10.16 270)
+				(length 2.54)
+				(name "CATHODE"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "4"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "C_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_0_1"
+			(polyline
+				(pts
+					(xy -2.032 0.762) (xy 2.032 0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -2.032 -0.762) (xy 2.032 -0.762)
+				)
+				(stroke
+					(width 0.508)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "C_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Transistor_FET:Q_NMOS_GDS"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "Q"
+			(at 5.08 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "Q_NMOS_GDS"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "N-MOSFET transistor, gate/drain/source"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "transistor NMOS N-MOS N-MOSFET"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "Q_NMOS_GDS_0_1"
+			(polyline
+				(pts
+					(xy 0.254 1.905) (xy 0.254 -1.905)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 0) (xy -2.54 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 2.286) (xy 0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 0.508) (xy 0.762 -0.508)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.27) (xy 0.762 -2.286)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.762 -1.778) (xy 3.302 -1.778) (xy 3.302 1.778) (xy 0.762 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.016 0) (xy 2.032 0.381) (xy 2.032 -0.381) (xy 1.016 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 1.651 0)
+				(radius 2.794)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 2.54) (xy 2.54 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(circle
+				(center 2.54 1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(circle
+				(center 2.54 -1.778)
+				(radius 0.254)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.54 -2.54) (xy 2.54 0) (xy 0.762 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 2.921 0.381) (xy 3.683 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 3.302 0.381) (xy 2.921 -0.254) (xy 3.683 -0.254) (xy 3.302 0.381)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "Q_NMOS_GDS_1_1"
+			(pin input line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "G"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 5.08 270)
+				(length 2.54)
+				(name "D"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 2.54 -5.08 90)
+				(length 2.54)
+				(name "S"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Jumper:SolderJumper_2_Open"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "JP"
+			(at 0 2.032 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "SolderJumper_2_Open"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Solder Jumper, 2-pole, open"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "solder jumper SPST"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "SolderJumper*Open*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "SolderJumper_2_Open_0_1"
+			(polyline
+				(pts
+					(xy -0.254 1.016) (xy -0.254 -1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -0.254 -1.016)
+				(mid -1.2656 0)
+				(end -0.254 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start -0.254 -1.016)
+				(mid -1.2656 0)
+				(end -0.254 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(arc
+				(start 0.254 1.016)
+				(mid 1.2656 0)
+				(end 0.254 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(arc
+				(start 0.254 1.016)
+				(mid 1.2656 0)
+				(end 0.254 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.254 1.016) (xy 0.254 -1.016)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "SolderJumper_2_Open_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:D_Zener"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "D_Zener"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Zener diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "D_Zener_0_1"
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27) (xy -0.762 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 0) (xy -1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "D_Zener_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:C_Polarized"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.254)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0.635 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "C_Polarized"
+			(at 0.635 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" ""
+			(at 0.9652 -3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Polarized capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "cap capacitor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "CP_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "C_Polarized_0_1"
+			(rectangle
+				(start -2.286 0.508)
+				(end 2.286 1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 2.286) (xy -0.762 2.286)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 2.794) (xy -1.27 1.778)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(rectangle
+				(start 2.286 -0.508)
+				(end -2.286 -1.016)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type outline)
+				)
+			)
+		)
+		(symbol "C_Polarized_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 2.794)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:LED"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 1.016)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LED"
+			(at 0 -2.54 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Light emitting diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Sim.Pins" "1=K 2=A"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "LED diode"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "LED* LED_SMD:* LED_THT:*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "LED_0_1"
+			(polyline
+				(pts
+					(xy -3.048 -0.762) (xy -4.572 -2.286) (xy -3.81 -2.286) (xy -4.572 -2.286) (xy -4.572 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.778 -0.762) (xy -3.302 -2.286) (xy -2.54 -2.286) (xy -3.302 -2.286) (xy -3.302 -1.524)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 0) (xy 1.27 0)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -1.27 -1.27) (xy -1.27 1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 1.27 -1.27) (xy 1.27 1.27) (xy -1.27 0) (xy 1.27 -1.27)
+				)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "LED_1_1"
+			(pin passive line
+				(at -3.81 0 0)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 3.81 0 180)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Device:R"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 2.032 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "R"
+			(at 0 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at -1.778 0 90)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "R res resistor"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "R_*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "R_0_1"
+			(rectangle
+				(start -1.016 -2.54)
+				(end 1.016 2.54)
+				(stroke
+					(width 0.254)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "R_1_1"
+			(pin passive line
+				(at 0 3.81 270)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 0 -3.81 90)
+				(length 1.27)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Connector:TestPoint"
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0.762)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "TP"
+			(at 0 6.858 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "TestPoint"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 5.08 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "test point"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "test point tp"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "Pin* Test*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "TestPoint_0_1"
+			(circle
+				(center 0 3.302)
+				(radius 0.762)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "TestPoint_1_1"
+			(pin passive line
+				(at 0 0 90)
+				(length 2.54)
+				(name "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "Mechanical:MountingHole"
+		(pin_names
+			(offset 1.016)
+		)
+		(exclude_from_sim no)
+		(in_bom no)
+		(on_board yes)
+		(property "Reference" "H"
+			(at 0 5.08 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "MountingHole"
+			(at 0 3.175 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Mounting Hole without connection"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "mounting hole"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_fp_filters" "MountingHole*"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "MountingHole_0_1"
+			(circle
+				(center 0 0)
+				(radius 1.27)
+				(stroke
+					(width 1.27)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+(symbol "power:PWR_FLAG"
+		(power)
+		(pin_numbers
+			(hide yes)
+		)
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "#FLG"
+			(at 0 1.905 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Value" "PWR_FLAG"
+			(at 0 3.81 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" "Special symbol for telling ERC where power comes from"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "ki_keywords" "flag power"
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "PWR_FLAG_0_0"
+			(pin power_out line
+				(at 0 0 90)
+				(length 0)
+				(name "~"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+		)
+		(symbol "PWR_FLAG_0_1"
+			(polyline
+				(pts
+					(xy 0 0) (xy 0 1.27) (xy -1.016 1.905) (xy 0 2.54) (xy 1.016 1.905) (xy 0 1.27)
+				)
+				(stroke
+					(width 0)
+					(type default)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+(rectangle (start 17.78 20.32) (end 403.86 93.98) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "9be951f1-3811-5b89-a6c8-e4d7d7929cef"))
+(text "段 A 足回り（1 段目＝上）：ヒューズ 30 A（電源入力・非常停止基板）から" (exclude_from_sim no) (at 19.78 25.32 0) (effects (font (size 2.5 2.5)) (justify left bottom)) (uuid "3d2a664a-7f4c-5a78-ba20-58ccb94e7ebf"))
+(text "受け口（裏、XT60 オス）→ LM74700 ＋ HSU6040 ×3 並列で逆流防止 → 段の＋の面 → XT30 メス ×5。JP をはんだと電線でつなぐと逆流防止をやめる（回生で電圧が上がりすぎるとき）" (exclude_from_sim no) (at 19.78 29.82 0) (effects (font (size 1.5 1.5)) (justify left bottom)) (uuid "4fd28caf-4274-5c90-90e9-1e7e5307549c"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 35.56 50.8 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "2993ef81-a2d8-507a-b6fe-5829873df756")
+(property "Reference" "J16" (at 35.56 46.99 0) (effects (font (size 1.27 1.27))))
+(property "Value" "IN A（裏、XT60 オス）" (at 35.56 55.88 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical" (at 35.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 35.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 35.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "手" (at 35.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "チームで用意" (at 35.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "参考：JLCPCB C19268037" (at 35.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "—" (at 35.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "仕様は横向きの XT60PW-M（秋月 118156）。差したプラグが XT30 の足に載るので立つ形に変えた（回路図v1_メモ.md）。電線側は XT60U-F（秋月 117952）" (at 35.56 50.8 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "22004925-61d2-5ccb-bbac-60a8f045a65a"))
+(pin "2" (uuid "60961c3d-c817-5178-91bb-fa17f1373bf4"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J16") (unit 1)))))
+(wire (pts (xy 30.48 50.8) (xy 27.94 50.8)) (stroke (width 0) (type default)) (uuid "c196001a-e4a3-50f9-aa8c-0e4ab790f541"))
+(label "GND" (at 27.94 50.8 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6a3cf6b3-4195-5cff-9648-51d9032a9ac5"))
+(wire (pts (xy 30.48 53.34) (xy 27.94 53.34)) (stroke (width 0) (type default)) (uuid "27f43aac-b301-5ffa-a79d-c2feea0b8cf0"))
+(label "+24V_A_IN" (at 27.94 53.34 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "660148fb-2289-5b21-afb5-b0af6c1683d9"))
+(symbol (lib_id "Power_Management:LM74700") (at 99.06 76.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "1c44ca4e-d59b-5b89-b320-bf93536fbd36")
+(property "Reference" "U1" (at 88.9 64.77 0) (effects (font (size 1.27 1.27))))
+(property "Value" "LM74700QDBVRQ1" (at 106.68 64.77 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 99.06 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 99.06 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 99.06 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 99.06 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 99.06 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C2941042" (at 99.06 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 99.06 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "理想ダイオードの制御 IC。Basic に同じ働きがないため Extended" (at 99.06 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2941042" (at 99.06 76.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "537c3ee2-c790-5f30-be30-867d09587a1b"))
+(pin "3" (uuid "5af33394-d17a-55c6-b65b-5227c17a72ed"))
+(pin "6" (uuid "43425c4e-32d5-5cf5-9a3f-643337769d39"))
+(pin "5" (uuid "e13fc58a-fd44-525a-b2c6-c50e1f1b5443"))
+(pin "2" (uuid "2063b178-ad87-554f-9718-cb9495c76838"))
+(pin "4" (uuid "c9ac3966-f999-5e4b-9924-b64d12405947"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "U1") (unit 1)))))
+(wire (pts (xy 86.36 78.74) (xy 83.82 78.74)) (stroke (width 0) (type default)) (uuid "3e9cd361-2404-5c7a-bb66-27923f757201"))
+(label "VCAP_A" (at 83.82 78.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b39abccd-fbbd-5a14-875b-1f8b5806b92c"))
+(wire (pts (xy 86.36 81.28) (xy 83.82 81.28)) (stroke (width 0) (type default)) (uuid "cee21b68-3c0e-543f-80ad-50e12adcacbc"))
+(label "+24V_A_IN" (at 83.82 81.28 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "3a5d3bf4-df67-5c4e-afb2-a70d3f5907bf"))
+(wire (pts (xy 91.44 66.04) (xy 91.44 63.5)) (stroke (width 0) (type default)) (uuid "b746f9c2-2c1f-555d-8f9a-28dc5d0726a1"))
+(label "+24V_A_IN" (at 91.44 63.5 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "01cec80b-3a8f-5f5a-95b1-a1a7ba89f41f"))
+(wire (pts (xy 99.06 66.04) (xy 99.06 63.5)) (stroke (width 0) (type default)) (uuid "908cbe6e-9f0d-593b-a38e-e6342930fdd8"))
+(label "GATE_A" (at 99.06 63.5 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "163c656c-2abb-5648-8496-e398b0f844b1"))
+(wire (pts (xy 99.06 86.36) (xy 99.06 88.9)) (stroke (width 0) (type default)) (uuid "f9976a28-0516-5fae-9a57-9af456d8539a"))
+(label "GND" (at 99.06 88.9 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "cc90447e-cb69-5292-8702-4671a869f51f"))
+(wire (pts (xy 106.68 66.04) (xy 106.68 63.5)) (stroke (width 0) (type default)) (uuid "32940055-16e9-5124-98a1-a1737b89fe3c"))
+(label "+24V_A" (at 106.68 63.5 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "db8a68d4-d173-5466-bf81-10f8b167fd71"))
+(symbol (lib_id "Device:C") (at 71.12 83.82 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6333f4bd-f670-50bd-938f-ffee065c0b3d")
+(property "Reference" "C1" (at 71.12 80.01 0) (effects (font (size 1.27 1.27))))
+(property "Value" "0.1u 50V" (at 71.12 87.63 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 71.12 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 71.12 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 71.12 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 71.12 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 71.12 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C14663" (at 71.12 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Basic" (at 71.12 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "LM74700 の VCAP" (at 71.12 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 71.12 83.82 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "576be5f5-cda5-54a0-8952-de2bcff591b5"))
+(pin "2" (uuid "cf952af1-cdff-5958-ba1c-7ecbe108794d"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "C1") (unit 1)))))
+(wire (pts (xy 71.12 80.01) (xy 71.12 77.47)) (stroke (width 0) (type default)) (uuid "a5df09f0-023e-5979-9bc7-3527d8fdb881"))
+(label "VCAP_A" (at 71.12 77.47 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d43ec480-50d5-5964-bfdd-a32e043f3c38"))
+(wire (pts (xy 71.12 87.63) (xy 71.12 90.17)) (stroke (width 0) (type default)) (uuid "6554dcbd-419d-5630-a135-d2850c0f63c3"))
+(label "+24V_A_IN" (at 71.12 90.17 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "2f1ea1c7-56da-500e-9b51-337b875edc27"))
+(symbol (lib_id "Transistor_FET:Q_NMOS_GDS") (at 127 53.34 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "e3e3d05a-25f3-5cbc-8444-da1f97f69c13")
+(property "Reference" "Q1" (at 121.92 46.99 90) (effects (font (size 1.27 1.27))))
+(property "Value" "HSU6040" (at 132.08 46.99 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 127 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 127 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 127 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 127 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 127 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C508793" (at 127 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 127 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "60V・112A・約 5 mΩ。電源入力・非常停止基板と同じ部品。段ごとに 3 個並列。Basic に同じ働き（大電流）がないため Extended" (at 127 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C508793" (at 127 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "46179e27-39c5-5197-bf9e-98a9d2ef4e91"))
+(pin "2" (uuid "4bcc0705-e189-567e-843c-84088e6b489d"))
+(pin "3" (uuid "4c6e2ed7-1c97-5aa9-9132-7b4b306b78e1"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "Q1") (unit 1)))))
+(wire (pts (xy 127 58.42) (xy 127 60.96)) (stroke (width 0) (type default)) (uuid "2e076a0d-d33e-5a24-ae31-0f5dda2bd561"))
+(label "GATE_A" (at 127 60.96 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1c551cb1-881b-51e5-9095-f9c72dc3d2d8"))
+(wire (pts (xy 132.08 50.8) (xy 134.62 50.8)) (stroke (width 0) (type default)) (uuid "e5e7e3e5-f483-50a7-99aa-d52df008c3a0"))
+(label "+24V_A_IN" (at 134.62 50.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ec13989f-d67c-522d-bf45-cf74eb788bf4"))
+(wire (pts (xy 121.92 50.8) (xy 119.38 50.8)) (stroke (width 0) (type default)) (uuid "89348feb-960f-52f5-88a6-a3d3c0f297e2"))
+(label "+24V_A" (at 119.38 50.8 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "0950da1b-c3a7-5c6b-8bd6-d9e57be7b393"))
+(symbol (lib_id "Transistor_FET:Q_NMOS_GDS") (at 162.56 53.34 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5d00945b-03ef-5c0c-aa49-e4bd7dfac8f2")
+(property "Reference" "Q2" (at 157.48 46.99 90) (effects (font (size 1.27 1.27))))
+(property "Value" "HSU6040" (at 167.64 46.99 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 162.56 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 162.56 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 162.56 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 162.56 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 162.56 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C508793" (at 162.56 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 162.56 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "60V・112A・約 5 mΩ。電源入力・非常停止基板と同じ部品。段ごとに 3 個並列。Basic に同じ働き（大電流）がないため Extended" (at 162.56 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C508793" (at 162.56 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "97ccaa72-2049-5fc5-90a7-65c32aecbdf6"))
+(pin "2" (uuid "c248a719-cd07-533c-914a-5191a84d9fcf"))
+(pin "3" (uuid "1c9fd0d3-1ac3-52c0-b8fa-70c60ea17957"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "Q2") (unit 1)))))
+(wire (pts (xy 162.56 58.42) (xy 162.56 60.96)) (stroke (width 0) (type default)) (uuid "8efb4695-1efb-58df-9852-6cee75431b4c"))
+(label "GATE_A" (at 162.56 60.96 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "55cf43b6-b47f-5918-9360-b394b3781d9e"))
+(wire (pts (xy 167.64 50.8) (xy 170.18 50.8)) (stroke (width 0) (type default)) (uuid "258d213a-1af8-5f0c-8774-2a06f85d3844"))
+(label "+24V_A_IN" (at 170.18 50.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1d5e216b-18b0-509a-94b1-8e07a7e29462"))
+(wire (pts (xy 157.48 50.8) (xy 154.94 50.8)) (stroke (width 0) (type default)) (uuid "6c20ad6d-df94-57e5-a7f4-659bd193b460"))
+(label "+24V_A" (at 154.94 50.8 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "63a65509-7e9c-59ee-b2cc-a057f0eb0b54"))
+(symbol (lib_id "Transistor_FET:Q_NMOS_GDS") (at 198.12 53.34 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "861edec6-b4a3-5c59-a026-434a77ca797d")
+(property "Reference" "Q3" (at 193.04 46.99 90) (effects (font (size 1.27 1.27))))
+(property "Value" "HSU6040" (at 203.2 46.99 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 198.12 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 198.12 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 198.12 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 198.12 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 198.12 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C508793" (at 198.12 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 198.12 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "60V・112A・約 5 mΩ。電源入力・非常停止基板と同じ部品。段ごとに 3 個並列。Basic に同じ働き（大電流）がないため Extended" (at 198.12 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C508793" (at 198.12 53.34 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "815c16f6-17ae-5515-8f93-5ee2e25a3e0b"))
+(pin "2" (uuid "83386891-bfbb-5a00-8c13-edaab3db62e9"))
+(pin "3" (uuid "9ff30e2b-e7c5-5c06-87d6-1331cc0d4bd4"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "Q3") (unit 1)))))
+(wire (pts (xy 198.12 58.42) (xy 198.12 60.96)) (stroke (width 0) (type default)) (uuid "8763e56e-ede2-514a-a86f-c4cbd533ad00"))
+(label "GATE_A" (at 198.12 60.96 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "61eb54b2-eca6-59e6-885c-aaba3680a270"))
+(wire (pts (xy 203.2 50.8) (xy 205.74 50.8)) (stroke (width 0) (type default)) (uuid "e52447eb-155c-56df-888f-1d8ffa409161"))
+(label "+24V_A_IN" (at 205.74 50.8 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "031543ff-44ad-57f2-b693-443e147261bb"))
+(wire (pts (xy 193.04 50.8) (xy 190.5 50.8)) (stroke (width 0) (type default)) (uuid "d235436b-0e24-5459-bec3-d91206cc1c32"))
+(label "+24V_A" (at 190.5 50.8 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d0301904-5b41-5664-8780-5ad3a341a2ee"))
+(symbol (lib_id "Jumper:SolderJumper_2_Open") (at 162.56 35.56 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "11674087-fb82-5f4b-9478-229323726242")
+(property "Reference" "JP1" (at 162.56 31.75 0) (effects (font (size 1.27 1.27))))
+(property "Value" "BYPASS（電線でつなぐ）" (at 162.56 39.37 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TRT:Jumper_Bridge_Pad2.0x4.0mm_Gap1.6mm" (at 162.56 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 162.56 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 162.56 35.56 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "2eeac58f-865d-5e3f-9d66-fab439df80b2"))
+(pin "2" (uuid "01e811ec-b9e3-5bd4-ae0a-16a93d3cc5d2"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "JP1") (unit 1)))))
+(wire (pts (xy 158.75 35.56) (xy 156.21 35.56)) (stroke (width 0) (type default)) (uuid "994d23c0-22bb-5ecf-9adb-48ec240706ce"))
+(label "+24V_A_IN" (at 156.21 35.56 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e682ba84-9bbf-5dd7-9c7c-4987a620f095"))
+(wire (pts (xy 166.37 35.56) (xy 168.91 35.56)) (stroke (width 0) (type default)) (uuid "cce53e56-ffae-5981-9a93-51fd3be8eba2"))
+(label "+24V_A" (at 168.91 35.56 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "e71d1b48-1782-5ac6-acdf-77940fb14945"))
+(symbol (lib_id "Device:D_Zener") (at 241.3 66.04 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8bca2869-102e-523a-bc57-be4a1815ba1c")
+(property "Reference" "D1" (at 246.38 64.77 90) (effects (font (size 1.27 1.27))))
+(property "Value" "SMCJ28A" (at 246.38 67.31 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Diode_SMD:D_SMC" (at 241.3 66.04 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 241.3 66.04 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 241.3 66.04 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 241.3 66.04 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 241.3 66.04 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C406213" (at 241.3 66.04 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 241.3 66.04 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "1 番＝カソード（＋側）。Basic に同じ働きがないため Extended" (at 241.3 66.04 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C406213" (at 241.3 66.04 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "6428dd32-0658-5e96-ab26-b0dc46037979"))
+(pin "2" (uuid "c598b2a4-38a7-5ead-aa33-c2d189c23565"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "D1") (unit 1)))))
+(wire (pts (xy 241.3 62.23) (xy 241.3 59.69)) (stroke (width 0) (type default)) (uuid "1d13bbde-ce2e-57ae-9a2b-1989fdcc096d"))
+(label "+24V_A" (at 241.3 59.69 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "64528917-ede1-56c4-b17a-09119e0a7f88"))
+(wire (pts (xy 241.3 69.85) (xy 241.3 72.39)) (stroke (width 0) (type default)) (uuid "9c358d4d-6673-5413-bb49-5f153da7a1d2"))
+(label "GND" (at 241.3 72.39 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "3f5350d4-6baa-5a70-a1d8-0c98962abca1"))
+(symbol (lib_id "Device:C_Polarized") (at 266.7 66.04 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "708f9372-e341-506e-988b-6ff2bafd60a1")
+(property "Reference" "C4" (at 271.78 64.77 0) (effects (font (size 1.27 1.27))))
+(property "Value" "1000u 50V ルビコン PX 12.5x25（寝かせる）" (at 271.78 67.31 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TRT:CP_Lying_D12.5mm_L25.0mm_P5.00mm" (at 266.7 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 266.7 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 266.7 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "手" (at 266.7 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "秋月電子通商" (at 266.7 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "113081" (at 266.7 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "—" (at 266.7 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "裏に寝かせて付ける。足を曲げる前に向き（＋）を確かめる。φ16 の ZLH（108442）では裏の幅（x 16.5〜64.0）に 3 つ入らないため φ12.5 の PX にした" (at 266.7 66.04 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "7ddb8e09-6122-5e9b-ae6d-627159bdba9f"))
+(pin "2" (uuid "03635d3d-388d-594a-b0d8-7f7cf8189d8f"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "C4") (unit 1)))))
+(wire (pts (xy 266.7 62.23) (xy 266.7 59.69)) (stroke (width 0) (type default)) (uuid "83dba545-0891-5638-be2e-7d40e013cfea"))
+(label "+24V_A" (at 266.7 59.69 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "9d6cc89c-8ff7-5581-abe6-d1aede27a3dc"))
+(wire (pts (xy 266.7 69.85) (xy 266.7 72.39)) (stroke (width 0) (type default)) (uuid "21d6e7c3-b1f3-5ed3-802b-4d42832600ba"))
+(label "GND" (at 266.7 72.39 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d02895e2-1cf7-52a3-9a2b-afb28acbd0b2"))
+(symbol (lib_id "Device:LED") (at 297.18 60.96 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ddf36f43-29a4-5dba-b0a9-ece4c2622b49")
+(property "Reference" "D4" (at 302.26 59.69 90) (effects (font (size 1.27 1.27))))
+(property "Value" "A（緑）" (at 302.26 62.23 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 297.18 60.96 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 297.18 60.96 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 297.18 60.96 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 297.18 60.96 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 297.18 60.96 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C2297" (at 297.18 60.96 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Basic" (at 297.18 60.96 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "段の通電。パネルの覗き穴から見る" (at 297.18 60.96 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2297" (at 297.18 60.96 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "3dd2eabe-c58f-596a-b6c1-0dc20057706c"))
+(pin "2" (uuid "ce6899c3-6dab-5160-b9df-b1a8801cd3f6"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "D4") (unit 1)))))
+(wire (pts (xy 297.18 64.77) (xy 297.18 67.31)) (stroke (width 0) (type default)) (uuid "f0402f60-aa1c-5497-82ad-4ebebbd6b3fe"))
+(label "+24V_A" (at 297.18 67.31 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "2a9cb929-3e4c-5892-8d98-7dda7a04efa0"))
+(wire (pts (xy 297.18 57.15) (xy 297.18 54.61)) (stroke (width 0) (type default)) (uuid "ec3c6cd8-4881-5c38-8114-30909670372b"))
+(label "LED_A" (at 297.18 54.61 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "4c5dc3c3-64df-5ffa-a4a0-86330a5558be"))
+(symbol (lib_id "Device:R") (at 297.18 81.28 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f4df0c86-d6a1-5d69-ac1b-ee73a8a9c804")
+(property "Reference" "R1" (at 302.26 80.01 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 302.26 82.55 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 297.18 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 297.18 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 297.18 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 297.18 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 297.18 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C25804" (at 297.18 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Basic" (at 297.18 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "LED 用（約 2 mA）" (at 297.18 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 297.18 81.28 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "366ba9b2-b1d7-5c51-8ce6-3094b062211c"))
+(pin "2" (uuid "ec7ddd54-be5d-5b34-b775-a26abb24e735"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "R1") (unit 1)))))
+(wire (pts (xy 297.18 77.47) (xy 297.18 74.93)) (stroke (width 0) (type default)) (uuid "9c0b6cac-fc26-5a27-ba84-f3eb8e621ac1"))
+(label "LED_A" (at 297.18 74.93 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "8873a38e-71d3-53d7-b390-6918abcd3b01"))
+(wire (pts (xy 297.18 85.09) (xy 297.18 87.63)) (stroke (width 0) (type default)) (uuid "0d6a64f4-72d9-5685-80af-0f64974f8761"))
+(label "GND" (at 297.18 87.63 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a8c5b798-b618-5140-a028-3eef6876af80"))
+(symbol (lib_id "Connector:TestPoint") (at 50.8 88.9 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "4d6e2c03-f8dc-5ea2-b8b4-e4714c11d5a6")
+(property "Reference" "TP1" (at 50.8 83.82 0) (effects (font (size 1.27 1.27))))
+(property "Value" "A IN" (at 50.8 93.98 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 50.8 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 50.8 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 50.8 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "ea97128f-cfd0-5913-9b26-dc5ca6dc5812"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "TP1") (unit 1)))))
+(wire (pts (xy 50.8 88.9) (xy 50.8 91.44)) (stroke (width 0) (type default)) (uuid "7649e9b2-0ab8-5f29-aa22-7348fc7943e4"))
+(label "+24V_A_IN" (at 50.8 91.44 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a386a87a-f204-5d4f-853c-f48d529e5e1e"))
+(symbol (lib_id "Connector:TestPoint") (at 220.98 88.9 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "4a978145-a9d1-5562-ab52-6c1fc5958d72")
+(property "Reference" "TP2" (at 220.98 83.82 0) (effects (font (size 1.27 1.27))))
+(property "Value" "A OUT" (at 220.98 93.98 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 220.98 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 220.98 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 220.98 88.9 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "0f8b1db9-1385-53cd-92cb-55ca447c5468"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "TP2") (unit 1)))))
+(wire (pts (xy 220.98 88.9) (xy 220.98 91.44)) (stroke (width 0) (type default)) (uuid "35012505-651e-52f5-bb72-6b628df9790a"))
+(label "+24V_A" (at 220.98 91.44 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a82c2610-c0ab-5404-99b9-0c9c75f5d6cd"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 335.28 45.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0045a023-5956-5fac-8b29-db16d8a4a4e9")
+(property "Reference" "J1" (at 335.28 41.91 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 1" (at 335.28 50.8 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 335.28 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 335.28 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 335.28 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 335.28 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 335.28 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 335.28 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 335.28 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 335.28 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 335.28 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "ef466879-ea47-5ce1-8a9d-9b20f90a450d"))
+(pin "2" (uuid "883b3658-160d-57b4-874f-a8f1e6d18b6a"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J1") (unit 1)))))
+(wire (pts (xy 330.2 45.72) (xy 327.66 45.72)) (stroke (width 0) (type default)) (uuid "8a12ec69-ee13-585d-8349-9c6b9196d2ef"))
+(label "GND" (at 327.66 45.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "309e48f7-26e0-57a3-bbee-539128cf6755"))
+(wire (pts (xy 330.2 48.26) (xy 327.66 48.26)) (stroke (width 0) (type default)) (uuid "ff4a4e05-7173-5047-8279-285d0b596c5e"))
+(label "+24V_A" (at 327.66 48.26 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "80710fb0-0025-5efc-8db2-cb2ab7989053"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 358.14 45.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "29c7f42c-5d50-5379-87e5-2d6760efe31d")
+(property "Reference" "J2" (at 358.14 41.91 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 2" (at 358.14 50.8 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 358.14 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 358.14 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 358.14 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 358.14 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 358.14 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 358.14 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 358.14 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 358.14 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 358.14 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "4fea0a6a-4a78-561f-8262-90007d998245"))
+(pin "2" (uuid "5c00929f-784a-56f9-8829-c973c7ef146e"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J2") (unit 1)))))
+(wire (pts (xy 353.06 45.72) (xy 350.52 45.72)) (stroke (width 0) (type default)) (uuid "83273edb-77d9-5b7b-af82-08be162eb6ba"))
+(label "GND" (at 350.52 45.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a3578f8d-e585-5ad3-916a-31994b189856"))
+(wire (pts (xy 353.06 48.26) (xy 350.52 48.26)) (stroke (width 0) (type default)) (uuid "9cbee935-d3b3-590e-8c46-c31ab507382f"))
+(label "+24V_A" (at 350.52 48.26 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6b02cd3f-dff9-5b8c-a722-4a057100a613"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 381 45.72 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "dfbc0498-842b-5239-bcc4-7af0436f6425")
+(property "Reference" "J3" (at 381 41.91 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 3" (at 381 50.8 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 381 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 381 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 381 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 381 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 381 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 381 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 381 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 381 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 381 45.72 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "5fa56723-2c94-5f0e-a234-627a42400e42"))
+(pin "2" (uuid "60c7106d-25e1-5926-bafd-9c35346365a2"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J3") (unit 1)))))
+(wire (pts (xy 375.92 45.72) (xy 373.38 45.72)) (stroke (width 0) (type default)) (uuid "d02bfdf7-bc3a-5f1f-9ade-d06aa9dabcc8"))
+(label "GND" (at 373.38 45.72 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "eaad1888-9be5-5310-9436-ec6d762bd230"))
+(wire (pts (xy 375.92 48.26) (xy 373.38 48.26)) (stroke (width 0) (type default)) (uuid "7a9e3897-a179-580c-859b-b21d0414bb4f"))
+(label "+24V_A" (at 373.38 48.26 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "654fdc2e-1461-5f76-bb91-d7a47a8498bf"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 335.28 68.58 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4a04771d-701c-5954-adff-4602c22aa636")
+(property "Reference" "J4" (at 335.28 64.77 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 4" (at 335.28 73.66 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 335.28 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 335.28 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 335.28 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 335.28 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 335.28 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 335.28 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 335.28 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 335.28 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 335.28 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "768fe609-17c7-556f-a181-6e5fad1a0cdc"))
+(pin "2" (uuid "3d656f95-07f4-5bea-90bc-2992905e1a51"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J4") (unit 1)))))
+(wire (pts (xy 330.2 68.58) (xy 327.66 68.58)) (stroke (width 0) (type default)) (uuid "e501f137-5605-589d-835e-2c76555efb40"))
+(label "GND" (at 327.66 68.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "80a85b35-eba8-5092-833b-a4cde34b9b48"))
+(wire (pts (xy 330.2 71.12) (xy 327.66 71.12)) (stroke (width 0) (type default)) (uuid "cfbe8ef5-9c52-5d98-8901-365eba4cf674"))
+(label "+24V_A" (at 327.66 71.12 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "40993d5c-1920-57e9-bc73-092456b7d283"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 358.14 68.58 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fc37a9d1-5402-5b89-a4a6-765288dec287")
+(property "Reference" "J5" (at 358.14 64.77 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 5" (at 358.14 73.66 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 358.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 358.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 358.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 358.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 358.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 358.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 358.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 358.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 358.14 68.58 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "c47774e1-e6c9-57f3-87dc-130989fd53f4"))
+(pin "2" (uuid "21d439ce-8377-5aaf-b911-055d829c2559"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J5") (unit 1)))))
+(wire (pts (xy 353.06 68.58) (xy 350.52 68.58)) (stroke (width 0) (type default)) (uuid "a0d4615b-423f-5d08-bfd0-d783ec770e67"))
+(label "GND" (at 350.52 68.58 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "247900b5-052b-5cfb-b18e-cffce0031ae8"))
+(wire (pts (xy 353.06 71.12) (xy 350.52 71.12)) (stroke (width 0) (type default)) (uuid "07b35412-dd6c-5f7c-b3e8-a4f1fee48aba"))
+(label "+24V_A" (at 350.52 71.12 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6cb89205-fcf2-5c7a-9db0-de4e9fd18adf"))
+(rectangle (start 17.78 96.52) (end 403.86 170.18) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "5c8fa3f3-2602-5174-8222-151f7b33aa19"))
+(text "段 B アーム（2 段目＝中）：ヒューズ 25 A（電源入力・非常停止基板）から" (exclude_from_sim no) (at 19.78 101.52 0) (effects (font (size 2.5 2.5)) (justify left bottom)) (uuid "a51f066d-ec64-584e-bbbe-e04a5d5ae079"))
+(text "受け口（裏、XT60 オス）→ LM74700 ＋ HSU6040 ×3 並列で逆流防止 → 段の＋の面 → XT30 メス ×5。JP をはんだと電線でつなぐと逆流防止をやめる（回生で電圧が上がりすぎるとき）" (exclude_from_sim no) (at 19.78 106.02 0) (effects (font (size 1.5 1.5)) (justify left bottom)) (uuid "828cba71-6bcc-574a-80b9-cd8b50089c43"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 35.56 127 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ea9cbde4-04d5-56b3-829a-32dc6eba9d9f")
+(property "Reference" "J17" (at 35.56 123.19 0) (effects (font (size 1.27 1.27))))
+(property "Value" "IN B（裏、XT60 オス）" (at 35.56 132.08 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical" (at 35.56 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 35.56 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 35.56 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "手" (at 35.56 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "チームで用意" (at 35.56 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "参考：JLCPCB C19268037" (at 35.56 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "—" (at 35.56 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "仕様は横向きの XT60PW-M（秋月 118156）。差したプラグが XT30 の足に載るので立つ形に変えた（回路図v1_メモ.md）。電線側は XT60U-F（秋月 117952）" (at 35.56 127 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "ff71a31a-5d6c-5ba5-8217-93025610bdfc"))
+(pin "2" (uuid "4f4a4f55-1ef8-5770-b6d5-87594f973dbd"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J17") (unit 1)))))
+(wire (pts (xy 30.48 127) (xy 27.94 127)) (stroke (width 0) (type default)) (uuid "b7e8af59-7c3f-5898-8c9c-f0e80bbd372d"))
+(label "GND" (at 27.94 127 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ca85db63-1f38-5f96-9696-9226ee0f79c4"))
+(wire (pts (xy 30.48 129.54) (xy 27.94 129.54)) (stroke (width 0) (type default)) (uuid "339e213e-f6bc-5321-9982-eabfb8310dac"))
+(label "+24V_B_IN" (at 27.94 129.54 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "bffeee2f-7c2e-5434-85be-c91cdf3ac7f1"))
+(symbol (lib_id "Power_Management:LM74700") (at 99.06 152.4 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "45f9353a-49d1-59a4-b5ea-cfe010c0ba16")
+(property "Reference" "U2" (at 88.9 140.97 0) (effects (font (size 1.27 1.27))))
+(property "Value" "LM74700QDBVRQ1" (at 106.68 140.97 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 99.06 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 99.06 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 99.06 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 99.06 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 99.06 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C2941042" (at 99.06 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 99.06 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "理想ダイオードの制御 IC。Basic に同じ働きがないため Extended" (at 99.06 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2941042" (at 99.06 152.4 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "67a3216b-75f0-5c0f-9301-fa6704f4734a"))
+(pin "3" (uuid "5722e564-fcc7-5386-8a25-fc909c351dc8"))
+(pin "6" (uuid "96d5f7ee-eb86-5031-b972-db9bf7f88521"))
+(pin "5" (uuid "a3dddf3c-fa2e-5c9d-bf8e-086f94cb2f8c"))
+(pin "2" (uuid "28adbca2-ff22-541a-805a-9e7ae0d1ae25"))
+(pin "4" (uuid "454d60f0-f565-5f52-a176-0d382660ef3f"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "U2") (unit 1)))))
+(wire (pts (xy 86.36 154.94) (xy 83.82 154.94)) (stroke (width 0) (type default)) (uuid "b5c28985-3857-5e69-9ea0-47a70053c315"))
+(label "VCAP_B" (at 83.82 154.94 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f0124d03-0b41-5ee7-90e5-c35ba5504e4a"))
+(wire (pts (xy 86.36 157.48) (xy 83.82 157.48)) (stroke (width 0) (type default)) (uuid "27e63640-0a84-5aed-b22b-349c0d665519"))
+(label "+24V_B_IN" (at 83.82 157.48 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "27fb2c94-8f55-57ef-94a4-c3180b99ce75"))
+(wire (pts (xy 91.44 142.24) (xy 91.44 139.7)) (stroke (width 0) (type default)) (uuid "0289371d-22bb-53ae-8467-397c62ec5a23"))
+(label "+24V_B_IN" (at 91.44 139.7 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6ba9a8d1-6df4-56a8-9609-e989c0de6299"))
+(wire (pts (xy 99.06 142.24) (xy 99.06 139.7)) (stroke (width 0) (type default)) (uuid "d2bda718-98b1-5b27-b119-1595b4de5d48"))
+(label "GATE_B" (at 99.06 139.7 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5eff81cf-4fe7-5529-925c-936fd885aba2"))
+(wire (pts (xy 99.06 162.56) (xy 99.06 165.1)) (stroke (width 0) (type default)) (uuid "dcdbe1bb-5a7a-51bb-8f5c-1428a38bc9fe"))
+(label "GND" (at 99.06 165.1 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "3e6af0b4-7a93-51ff-9884-64fae62bc212"))
+(wire (pts (xy 106.68 142.24) (xy 106.68 139.7)) (stroke (width 0) (type default)) (uuid "0daa7b03-d3d5-54f2-810d-14e558a93c30"))
+(label "+24V_B" (at 106.68 139.7 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "b6ee6d6b-d0de-59bf-9640-156874ba5814"))
+(symbol (lib_id "Device:C") (at 71.12 160.02 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "ce43d277-e512-5a16-a48b-928998495210")
+(property "Reference" "C2" (at 71.12 156.21 0) (effects (font (size 1.27 1.27))))
+(property "Value" "0.1u 50V" (at 71.12 163.83 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 71.12 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 71.12 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 71.12 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 71.12 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 71.12 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C14663" (at 71.12 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Basic" (at 71.12 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "LM74700 の VCAP" (at 71.12 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 71.12 160.02 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "720c30b0-4c33-5354-ad4d-190d9fcb9063"))
+(pin "2" (uuid "b7436c88-ddac-584a-bda0-2b9726638587"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "C2") (unit 1)))))
+(wire (pts (xy 71.12 156.21) (xy 71.12 153.67)) (stroke (width 0) (type default)) (uuid "07d77363-b927-5acf-bc46-c64d8f5001ce"))
+(label "VCAP_B" (at 71.12 153.67 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "0f55f86a-3be0-576f-ac5a-ea1f0dfdd2c2"))
+(wire (pts (xy 71.12 163.83) (xy 71.12 166.37)) (stroke (width 0) (type default)) (uuid "d2e5bbed-9a7d-5f4d-98ef-fb46d3a0d1c8"))
+(label "+24V_B_IN" (at 71.12 166.37 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "664ba45c-e0e0-5a3d-a1bb-27f37f3ac61a"))
+(symbol (lib_id "Transistor_FET:Q_NMOS_GDS") (at 127 129.54 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "31c09e5e-8e85-5ad2-9ad3-b80792f93104")
+(property "Reference" "Q4" (at 121.92 123.19 90) (effects (font (size 1.27 1.27))))
+(property "Value" "HSU6040" (at 132.08 123.19 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 127 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 127 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 127 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 127 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 127 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C508793" (at 127 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 127 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "60V・112A・約 5 mΩ。電源入力・非常停止基板と同じ部品。段ごとに 3 個並列。Basic に同じ働き（大電流）がないため Extended" (at 127 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C508793" (at 127 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "76f09bbd-80ff-5d30-b4be-199a68dbde55"))
+(pin "2" (uuid "8ebce1d9-8d3e-57af-b7fb-df12210efa5c"))
+(pin "3" (uuid "b75f953d-7c05-5929-a8b7-ce6b1ea8b887"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "Q4") (unit 1)))))
+(wire (pts (xy 127 134.62) (xy 127 137.16)) (stroke (width 0) (type default)) (uuid "4f51f8ad-77c9-5068-a847-8d1480fe76d1"))
+(label "GATE_B" (at 127 137.16 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "cd654a73-c74e-5aff-b581-cb7c8513b485"))
+(wire (pts (xy 132.08 127) (xy 134.62 127)) (stroke (width 0) (type default)) (uuid "492a7c5b-4a22-537a-a651-20fa752756c5"))
+(label "+24V_B_IN" (at 134.62 127 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "55f2c4ca-f571-5168-b601-4ad7f1ff7c5d"))
+(wire (pts (xy 121.92 127) (xy 119.38 127)) (stroke (width 0) (type default)) (uuid "28f32a95-4bd7-5b69-b371-9bf20c143c62"))
+(label "+24V_B" (at 119.38 127 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d4738644-b848-5748-8e3e-fcafaef307a5"))
+(symbol (lib_id "Transistor_FET:Q_NMOS_GDS") (at 162.56 129.54 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "daf427eb-9d08-5da0-8045-39df04420e15")
+(property "Reference" "Q5" (at 157.48 123.19 90) (effects (font (size 1.27 1.27))))
+(property "Value" "HSU6040" (at 167.64 123.19 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 162.56 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 162.56 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 162.56 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 162.56 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 162.56 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C508793" (at 162.56 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 162.56 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "60V・112A・約 5 mΩ。電源入力・非常停止基板と同じ部品。段ごとに 3 個並列。Basic に同じ働き（大電流）がないため Extended" (at 162.56 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C508793" (at 162.56 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "0a85baf1-eed3-514e-bd6a-e2d91fe90abf"))
+(pin "2" (uuid "5d0eff54-1bc0-5889-9539-bcea446a5e82"))
+(pin "3" (uuid "e870af3d-cd06-547b-8db9-fff1a0c85ff6"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "Q5") (unit 1)))))
+(wire (pts (xy 162.56 134.62) (xy 162.56 137.16)) (stroke (width 0) (type default)) (uuid "f55a13cb-d8ac-5ed8-bec9-144cb924d8a3"))
+(label "GATE_B" (at 162.56 137.16 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "45b86790-2210-507c-ba1c-afc0ac97a1dd"))
+(wire (pts (xy 167.64 127) (xy 170.18 127)) (stroke (width 0) (type default)) (uuid "daf7beff-1705-5126-be93-24fdb20b2a16"))
+(label "+24V_B_IN" (at 170.18 127 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "d52850aa-7175-54f6-8254-a285aff8aeaa"))
+(wire (pts (xy 157.48 127) (xy 154.94 127)) (stroke (width 0) (type default)) (uuid "868a92f4-eeae-5801-8fce-81d5e7cbecbb"))
+(label "+24V_B" (at 154.94 127 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "7c4c0d2a-1379-5deb-842d-a46d62462c92"))
+(symbol (lib_id "Transistor_FET:Q_NMOS_GDS") (at 198.12 129.54 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5939aa7a-6f77-5a3f-8297-6330864e8b15")
+(property "Reference" "Q6" (at 193.04 123.19 90) (effects (font (size 1.27 1.27))))
+(property "Value" "HSU6040" (at 203.2 123.19 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 198.12 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 198.12 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 198.12 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 198.12 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 198.12 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C508793" (at 198.12 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 198.12 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "60V・112A・約 5 mΩ。電源入力・非常停止基板と同じ部品。段ごとに 3 個並列。Basic に同じ働き（大電流）がないため Extended" (at 198.12 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C508793" (at 198.12 129.54 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "23088a3d-d432-5a44-b9e1-81ad256fc228"))
+(pin "2" (uuid "92003ff4-ac34-5a51-b4a6-e19543b78068"))
+(pin "3" (uuid "3183d024-ad57-524f-955b-8a08d50fa365"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "Q6") (unit 1)))))
+(wire (pts (xy 198.12 134.62) (xy 198.12 137.16)) (stroke (width 0) (type default)) (uuid "c1b4463b-cae0-5fb6-8736-774a99d6f0d2"))
+(label "GATE_B" (at 198.12 137.16 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "9739e982-26af-5a4b-b925-25f4593aadad"))
+(wire (pts (xy 203.2 127) (xy 205.74 127)) (stroke (width 0) (type default)) (uuid "ad0860f8-1106-5ae7-924b-1199286c012e"))
+(label "+24V_B_IN" (at 205.74 127 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f70007c5-ebd6-5878-8866-2ad50b09d0a1"))
+(wire (pts (xy 193.04 127) (xy 190.5 127)) (stroke (width 0) (type default)) (uuid "20d89138-93b9-53bd-a1b3-fe75c1984e71"))
+(label "+24V_B" (at 190.5 127 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6e4980de-8cf6-5945-b6bf-496037f95773"))
+(symbol (lib_id "Jumper:SolderJumper_2_Open") (at 162.56 111.76 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d8981b78-003b-558a-a1ed-9eb0380c8854")
+(property "Reference" "JP2" (at 162.56 107.95 0) (effects (font (size 1.27 1.27))))
+(property "Value" "BYPASS（電線でつなぐ）" (at 162.56 115.57 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TRT:Jumper_Bridge_Pad2.0x4.0mm_Gap1.6mm" (at 162.56 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 162.56 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 162.56 111.76 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "87043a74-0f94-53f1-9f84-8a52197d24e2"))
+(pin "2" (uuid "d92a716b-b444-5216-ac0c-ae5b2ae9d199"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "JP2") (unit 1)))))
+(wire (pts (xy 158.75 111.76) (xy 156.21 111.76)) (stroke (width 0) (type default)) (uuid "8b00ddff-424d-5753-ad84-1daf898885f8"))
+(label "+24V_B_IN" (at 156.21 111.76 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4da55e8f-036a-52dd-837a-f015da7f58fd"))
+(wire (pts (xy 166.37 111.76) (xy 168.91 111.76)) (stroke (width 0) (type default)) (uuid "58a1bb0d-ae5d-5ee0-b9f7-72cf6d1b483a"))
+(label "+24V_B" (at 168.91 111.76 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "033059ca-e6ed-5201-be8e-f51192edd1c7"))
+(symbol (lib_id "Device:D_Zener") (at 241.3 142.24 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "7c6c9a77-6daa-58ae-a502-1603068b5d5e")
+(property "Reference" "D2" (at 246.38 140.97 90) (effects (font (size 1.27 1.27))))
+(property "Value" "SMCJ28A" (at 246.38 143.51 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Diode_SMD:D_SMC" (at 241.3 142.24 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 241.3 142.24 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 241.3 142.24 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 241.3 142.24 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 241.3 142.24 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C406213" (at 241.3 142.24 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 241.3 142.24 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "1 番＝カソード（＋側）。Basic に同じ働きがないため Extended" (at 241.3 142.24 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C406213" (at 241.3 142.24 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "68bc943f-1026-593a-aa23-8aaaf12d3650"))
+(pin "2" (uuid "fa03523b-42fc-52fb-be09-78e8e037db8e"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "D2") (unit 1)))))
+(wire (pts (xy 241.3 138.43) (xy 241.3 135.89)) (stroke (width 0) (type default)) (uuid "8ffa5b62-279a-52a5-b895-babff508bcad"))
+(label "+24V_B" (at 241.3 135.89 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f20883e4-0151-5294-ad9a-04d76aa581b8"))
+(wire (pts (xy 241.3 146.05) (xy 241.3 148.59)) (stroke (width 0) (type default)) (uuid "60311d68-fd48-5e54-a41e-62ffb3aa55a5"))
+(label "GND" (at 241.3 148.59 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "5d780c21-6c74-5311-a901-18b67c557173"))
+(symbol (lib_id "Device:C_Polarized") (at 266.7 142.24 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "be564058-b7f8-57a4-b643-7bb44dadebf0")
+(property "Reference" "C5" (at 271.78 140.97 0) (effects (font (size 1.27 1.27))))
+(property "Value" "1000u 50V ルビコン PX 12.5x25（寝かせる）" (at 271.78 143.51 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TRT:CP_Lying_D12.5mm_L25.0mm_P5.00mm" (at 266.7 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 266.7 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 266.7 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "手" (at 266.7 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "秋月電子通商" (at 266.7 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "113081" (at 266.7 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "—" (at 266.7 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "裏に寝かせて付ける。足を曲げる前に向き（＋）を確かめる。φ16 の ZLH（108442）では裏の幅（x 16.5〜64.0）に 3 つ入らないため φ12.5 の PX にした" (at 266.7 142.24 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "dc19a2e8-3678-5d3b-995f-66e34c194290"))
+(pin "2" (uuid "2da3d68c-af71-5089-b358-dae7c87d8e73"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "C5") (unit 1)))))
+(wire (pts (xy 266.7 138.43) (xy 266.7 135.89)) (stroke (width 0) (type default)) (uuid "c15e798b-9653-55f7-85d7-3ec68dc995cc"))
+(label "+24V_B" (at 266.7 135.89 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5180fa02-abe1-5767-9b64-a15cddacf3c2"))
+(wire (pts (xy 266.7 146.05) (xy 266.7 148.59)) (stroke (width 0) (type default)) (uuid "6b736311-2d52-59d0-b6dd-228a81c60490"))
+(label "GND" (at 266.7 148.59 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "71986681-8b1a-5490-ae99-d2b88bd54b77"))
+(symbol (lib_id "Device:LED") (at 297.18 137.16 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5158a2e0-9d46-5fc3-bdf0-6cc01ce5fb37")
+(property "Reference" "D5" (at 302.26 135.89 90) (effects (font (size 1.27 1.27))))
+(property "Value" "B（緑）" (at 302.26 138.43 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 297.18 137.16 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 297.18 137.16 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 297.18 137.16 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 297.18 137.16 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 297.18 137.16 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C2297" (at 297.18 137.16 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Basic" (at 297.18 137.16 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "段の通電。パネルの覗き穴から見る" (at 297.18 137.16 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2297" (at 297.18 137.16 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "84bc76c8-2363-51f1-8c53-870ab1ff6ece"))
+(pin "2" (uuid "bc7fbe6f-a153-5e3b-8517-f49f815cda6c"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "D5") (unit 1)))))
+(wire (pts (xy 297.18 140.97) (xy 297.18 143.51)) (stroke (width 0) (type default)) (uuid "631e79ee-47b2-5fcd-be4a-20ef6a2f582a"))
+(label "+24V_B" (at 297.18 143.51 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "29257994-b819-50b9-be6d-3cb7e7869f3a"))
+(wire (pts (xy 297.18 133.35) (xy 297.18 130.81)) (stroke (width 0) (type default)) (uuid "0f02c635-8b1f-56a3-9ed1-bf97c4fe03a7"))
+(label "LED_B" (at 297.18 130.81 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "3c9e019e-1485-5a8b-853a-5468b20c4301"))
+(symbol (lib_id "Device:R") (at 297.18 157.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "385c7fe9-d66e-5df6-9921-cc8dde069b56")
+(property "Reference" "R2" (at 302.26 156.21 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 302.26 158.75 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 297.18 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 297.18 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 297.18 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 297.18 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 297.18 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C25804" (at 297.18 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Basic" (at 297.18 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "LED 用（約 2 mA）" (at 297.18 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 297.18 157.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "1610614f-fff9-5765-b39d-c2b65b65a713"))
+(pin "2" (uuid "38fba358-9504-5fbd-aaa8-0205a2885aa0"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "R2") (unit 1)))))
+(wire (pts (xy 297.18 153.67) (xy 297.18 151.13)) (stroke (width 0) (type default)) (uuid "5fdaf561-250e-5ff6-88ef-3c56816a0724"))
+(label "LED_B" (at 297.18 151.13 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "74ec00f0-09a4-5505-9731-b3e0a4616f6c"))
+(wire (pts (xy 297.18 161.29) (xy 297.18 163.83)) (stroke (width 0) (type default)) (uuid "51a8701b-a9f4-56ec-8d60-1f50daeb84a6"))
+(label "GND" (at 297.18 163.83 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "44c5bb3c-26b7-5f13-bb43-666c41201d20"))
+(symbol (lib_id "Connector:TestPoint") (at 50.8 165.1 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "216953c9-1fe2-5637-b451-cfb06b4e13b6")
+(property "Reference" "TP3" (at 50.8 160.02 0) (effects (font (size 1.27 1.27))))
+(property "Value" "B IN" (at 50.8 170.18 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 50.8 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 50.8 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 50.8 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "97b004c9-d3bb-5777-a47d-98b9ed5eaf42"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "TP3") (unit 1)))))
+(wire (pts (xy 50.8 165.1) (xy 50.8 167.64)) (stroke (width 0) (type default)) (uuid "b14214a6-a635-5e8d-82be-8507b96c3a6e"))
+(label "+24V_B_IN" (at 50.8 167.64 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "dcce825e-0571-5f82-9297-ba4a5805ee9c"))
+(symbol (lib_id "Connector:TestPoint") (at 220.98 165.1 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "5624b196-11e5-5a8e-894e-54111af5e0c4")
+(property "Reference" "TP4" (at 220.98 160.02 0) (effects (font (size 1.27 1.27))))
+(property "Value" "B OUT" (at 220.98 170.18 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 220.98 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 220.98 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 220.98 165.1 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "88847468-7e7c-53dc-81ca-b4b6389cd628"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "TP4") (unit 1)))))
+(wire (pts (xy 220.98 165.1) (xy 220.98 167.64)) (stroke (width 0) (type default)) (uuid "8a9630f1-fea1-5e5e-84b7-9767a88cc1fb"))
+(label "+24V_B" (at 220.98 167.64 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "032cbe29-0753-5741-835f-570250a241da"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 335.28 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "79ad965f-bcb0-535e-a149-13452fc91d30")
+(property "Reference" "J6" (at 335.28 118.11 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 6" (at 335.28 127 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 335.28 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 335.28 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 335.28 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 335.28 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 335.28 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 335.28 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 335.28 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 335.28 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 335.28 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "4ed719d2-9c97-575b-9c1d-913cbbaf9524"))
+(pin "2" (uuid "15f2dcc5-64b6-50fe-8d3d-25addb5f118f"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J6") (unit 1)))))
+(wire (pts (xy 330.2 121.92) (xy 327.66 121.92)) (stroke (width 0) (type default)) (uuid "e13ffac4-c6bb-5054-8ba0-a30211acf5b2"))
+(label "GND" (at 327.66 121.92 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "c35fa1d9-798e-59c1-adfc-d20110b1efc9"))
+(wire (pts (xy 330.2 124.46) (xy 327.66 124.46)) (stroke (width 0) (type default)) (uuid "6f7e4cab-e218-583a-acfc-22320bad54e1"))
+(label "+24V_B" (at 327.66 124.46 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "af3a8300-693b-5f95-a973-8b4649df75a6"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 358.14 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c2d08b58-e7bf-5bdf-b2b3-f3f19406f90d")
+(property "Reference" "J7" (at 358.14 118.11 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 7" (at 358.14 127 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 358.14 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 358.14 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 358.14 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 358.14 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 358.14 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 358.14 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 358.14 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 358.14 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 358.14 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "acbf5b03-47e9-5753-b915-e4de437feedb"))
+(pin "2" (uuid "c437892a-1aac-53a5-a203-c57ea3c1db9b"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J7") (unit 1)))))
+(wire (pts (xy 353.06 121.92) (xy 350.52 121.92)) (stroke (width 0) (type default)) (uuid "d9503576-c5ca-5a79-b17d-5aa683d82042"))
+(label "GND" (at 350.52 121.92 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f1b363e7-5045-5cae-8940-ae10f9ae39d2"))
+(wire (pts (xy 353.06 124.46) (xy 350.52 124.46)) (stroke (width 0) (type default)) (uuid "9e5f2a0f-0b27-57be-86fe-5a02347ae6b2"))
+(label "+24V_B" (at 350.52 124.46 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "8fe9017e-f583-538f-869f-fe86cab29e79"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 381 121.92 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0bcc6819-2170-5a03-8091-769a228442a2")
+(property "Reference" "J8" (at 381 118.11 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 8" (at 381 127 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 381 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 381 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 381 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 381 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 381 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 381 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 381 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 381 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 381 121.92 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "3a3d340b-23b7-5bce-86bd-2c9794b039ed"))
+(pin "2" (uuid "7486f035-82cd-5ff2-9163-b9f87344040f"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J8") (unit 1)))))
+(wire (pts (xy 375.92 121.92) (xy 373.38 121.92)) (stroke (width 0) (type default)) (uuid "f100a1e5-4a57-510b-be29-ab3f24129c16"))
+(label "GND" (at 373.38 121.92 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "7a9c3638-3fe1-5245-b3f4-dbc892c2803a"))
+(wire (pts (xy 375.92 124.46) (xy 373.38 124.46)) (stroke (width 0) (type default)) (uuid "1aa844d8-a096-5547-9fa7-c4003666b255"))
+(label "+24V_B" (at 373.38 124.46 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d6821782-d0be-5a27-87d4-bc095978d489"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 335.28 144.78 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "cc7e5b21-b47c-5eac-aa37-67893b5bfaaf")
+(property "Reference" "J9" (at 335.28 140.97 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 9" (at 335.28 149.86 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 335.28 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 335.28 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 335.28 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 335.28 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 335.28 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 335.28 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 335.28 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 335.28 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 335.28 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "950c17ad-cebe-5ec5-8471-5908de0303ab"))
+(pin "2" (uuid "4af68183-77b6-5c46-8f25-4a7903207e8c"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J9") (unit 1)))))
+(wire (pts (xy 330.2 144.78) (xy 327.66 144.78)) (stroke (width 0) (type default)) (uuid "37f101f6-8e96-5e3d-b5c4-878e20e382b9"))
+(label "GND" (at 327.66 144.78 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b1e20392-d580-540e-96e9-821f6bfea46c"))
+(wire (pts (xy 330.2 147.32) (xy 327.66 147.32)) (stroke (width 0) (type default)) (uuid "a4f98b46-88da-5e02-abf9-ad657f95aacf"))
+(label "+24V_B" (at 327.66 147.32 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "83ad3ed6-5389-5438-84a5-fa9377c1366f"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 358.14 144.78 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "f9ec11b1-2fa7-5e27-bab6-dfb302d9254c")
+(property "Reference" "J10" (at 358.14 140.97 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 10" (at 358.14 149.86 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 358.14 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 358.14 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 358.14 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 358.14 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 358.14 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 358.14 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 358.14 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 358.14 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 358.14 144.78 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "8d61d02e-616a-501a-b2a5-21f616801cfd"))
+(pin "2" (uuid "ebfcd32c-b9db-501d-869c-ad2b50636379"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J10") (unit 1)))))
+(wire (pts (xy 353.06 144.78) (xy 350.52 144.78)) (stroke (width 0) (type default)) (uuid "059a40a2-5559-5702-b4ef-ca32388a33e9"))
+(label "GND" (at 350.52 144.78 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "9965cb21-4d62-5ebc-b745-b669c22b73b9"))
+(wire (pts (xy 353.06 147.32) (xy 350.52 147.32)) (stroke (width 0) (type default)) (uuid "dcaf7498-f69a-5f19-a0e4-7372557e53bb"))
+(label "+24V_B" (at 350.52 147.32 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b390bb92-4c11-5c71-90a5-22466678526c"))
+(rectangle (start 17.78 172.72) (end 403.86 246.38) (stroke (width 0.2) (type dash)) (fill (type none)) (uuid "6e693ad6-4405-5621-a237-85df12acf693"))
+(text "段 C その他（3 段目＝下）：ヒューズ 20 A（電源入力・非常停止基板）から" (exclude_from_sim no) (at 19.78 177.72 0) (effects (font (size 2.5 2.5)) (justify left bottom)) (uuid "4335e02e-3961-5e90-a7cf-e0abcc2dfd26"))
+(text "受け口（裏、XT60 オス）→ LM74700 ＋ HSU6040 ×3 並列で逆流防止 → 段の＋の面 → XT30 メス ×5。JP をはんだと電線でつなぐと逆流防止をやめる（回生で電圧が上がりすぎるとき）" (exclude_from_sim no) (at 19.78 182.22 0) (effects (font (size 1.5 1.5)) (justify left bottom)) (uuid "b9ba6c21-791d-50f8-81ae-f38db48587f6"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 35.56 203.2 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "50bddba3-f1c3-5280-806f-93d3e080b160")
+(property "Reference" "J18" (at 35.56 199.39 0) (effects (font (size 1.27 1.27))))
+(property "Value" "IN C（裏、XT60 オス）" (at 35.56 208.28 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT60-M_1x02_P7.20mm_Vertical" (at 35.56 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 35.56 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 35.56 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "手" (at 35.56 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "チームで用意" (at 35.56 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "参考：JLCPCB C19268037" (at 35.56 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "—" (at 35.56 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "仕様は横向きの XT60PW-M（秋月 118156）。差したプラグが XT30 の足に載るので立つ形に変えた（回路図v1_メモ.md）。電線側は XT60U-F（秋月 117952）" (at 35.56 203.2 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "a5896dd4-a236-5ef5-9c14-da621bf9e690"))
+(pin "2" (uuid "30b44b4d-6804-5613-a68b-cc13f59cf3f1"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J18") (unit 1)))))
+(wire (pts (xy 30.48 203.2) (xy 27.94 203.2)) (stroke (width 0) (type default)) (uuid "797141f3-246d-52d1-8c33-a649a451e21c"))
+(label "GND" (at 27.94 203.2 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d0b205bc-711b-5ea8-9386-b3864d98a97d"))
+(wire (pts (xy 30.48 205.74) (xy 27.94 205.74)) (stroke (width 0) (type default)) (uuid "7bf64890-f6c4-5c7c-97f4-f014ff12eb01"))
+(label "+24V_C_IN" (at 27.94 205.74 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6ab26812-6ddb-5a66-b3e2-0c0074657c04"))
+(symbol (lib_id "Power_Management:LM74700") (at 99.06 228.6 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fb422f63-3bf0-5aab-b9de-75b3dc43f50c")
+(property "Reference" "U3" (at 88.9 217.17 0) (effects (font (size 1.27 1.27))))
+(property "Value" "LM74700QDBVRQ1" (at 106.68 217.17 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6" (at 99.06 228.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 99.06 228.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 99.06 228.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 99.06 228.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 99.06 228.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C2941042" (at 99.06 228.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 99.06 228.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "理想ダイオードの制御 IC。Basic に同じ働きがないため Extended" (at 99.06 228.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2941042" (at 99.06 228.6 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "b539a712-135d-55b4-aeac-a005e6990048"))
+(pin "3" (uuid "7a3a5477-45d3-5652-a50a-e551ee82f2e2"))
+(pin "6" (uuid "bf9f4d8c-f11c-539f-a10d-f53917f12267"))
+(pin "5" (uuid "843d2462-ec8d-5e24-8f18-03bf077725aa"))
+(pin "2" (uuid "0c12975d-4fe8-5e56-8488-d4c00995d5bb"))
+(pin "4" (uuid "2a872d91-27db-5df2-be24-619649ea7438"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "U3") (unit 1)))))
+(wire (pts (xy 86.36 231.14) (xy 83.82 231.14)) (stroke (width 0) (type default)) (uuid "07afb6b6-b2e9-57f5-b23a-d17c55f121b1"))
+(label "VCAP_C" (at 83.82 231.14 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d123659f-d59d-5e90-8757-67ad11e488a0"))
+(wire (pts (xy 86.36 233.68) (xy 83.82 233.68)) (stroke (width 0) (type default)) (uuid "8cdc7eb9-a516-5d63-8b0b-31e3400cbb43"))
+(label "+24V_C_IN" (at 83.82 233.68 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "ad72615e-88fd-5ee5-ade5-3f2a30dffaff"))
+(wire (pts (xy 91.44 218.44) (xy 91.44 215.9)) (stroke (width 0) (type default)) (uuid "0f8cd69b-efc0-5a83-8cca-d6250f046b42"))
+(label "+24V_C_IN" (at 91.44 215.9 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ad2f4ab8-6373-5551-a622-2471854e2632"))
+(wire (pts (xy 99.06 218.44) (xy 99.06 215.9)) (stroke (width 0) (type default)) (uuid "8cd0aef1-42fd-5628-9473-ab338e6a837e"))
+(label "GATE_C" (at 99.06 215.9 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "31282121-59a4-5e5e-82d6-fd5f8821c662"))
+(wire (pts (xy 99.06 238.76) (xy 99.06 241.3)) (stroke (width 0) (type default)) (uuid "ec6fefaf-0382-55ba-8331-cf742b5b0578"))
+(label "GND" (at 99.06 241.3 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "41e3bbbe-b56c-523e-be8c-8f5d3ec76304"))
+(wire (pts (xy 106.68 218.44) (xy 106.68 215.9)) (stroke (width 0) (type default)) (uuid "57539eb7-7dee-5558-be80-686a475c0e77"))
+(label "+24V_C" (at 106.68 215.9 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "6f0fc0b9-a803-5ab1-9b9e-e04408a75ff2"))
+(symbol (lib_id "Device:C") (at 71.12 236.22 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "53c9bc79-f53b-5f59-b237-4f4fd18857a2")
+(property "Reference" "C3" (at 71.12 232.41 0) (effects (font (size 1.27 1.27))))
+(property "Value" "0.1u 50V" (at 71.12 240.03 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 71.12 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 71.12 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 71.12 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 71.12 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 71.12 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C14663" (at 71.12 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Basic" (at 71.12 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "LM74700 の VCAP" (at 71.12 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C14663" (at 71.12 236.22 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "3a5d81bd-6c8a-50f5-ae53-000426552a9f"))
+(pin "2" (uuid "495da426-87ca-5f0d-80cc-79d7cb0c820f"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "C3") (unit 1)))))
+(wire (pts (xy 71.12 232.41) (xy 71.12 229.87)) (stroke (width 0) (type default)) (uuid "511592e7-72d2-58b1-bc18-54b73c523d9a"))
+(label "VCAP_C" (at 71.12 229.87 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a782eeb0-619c-50b9-baa8-8316c790d753"))
+(wire (pts (xy 71.12 240.03) (xy 71.12 242.57)) (stroke (width 0) (type default)) (uuid "4c0d3f3c-b708-5b32-a4aa-d726cce4faba"))
+(label "+24V_C_IN" (at 71.12 242.57 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "5e20b21a-1701-5526-bd34-02d23b291c49"))
+(symbol (lib_id "Transistor_FET:Q_NMOS_GDS") (at 127 205.74 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "5b5c695b-ebbf-5a72-af92-a6b6d40d92cd")
+(property "Reference" "Q7" (at 121.92 199.39 90) (effects (font (size 1.27 1.27))))
+(property "Value" "HSU6040" (at 132.08 199.39 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 127 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 127 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 127 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 127 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 127 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C508793" (at 127 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 127 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "60V・112A・約 5 mΩ。電源入力・非常停止基板と同じ部品。段ごとに 3 個並列。Basic に同じ働き（大電流）がないため Extended" (at 127 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C508793" (at 127 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "2f5c422d-b836-54c7-9760-8c0d64219ead"))
+(pin "2" (uuid "b0a14b7f-c2f3-5c7e-8dbc-2358617282a7"))
+(pin "3" (uuid "60742482-bce9-5134-a84b-cee8bdae7153"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "Q7") (unit 1)))))
+(wire (pts (xy 127 210.82) (xy 127 213.36)) (stroke (width 0) (type default)) (uuid "e503062a-79a4-5a74-929c-755fe1506c05"))
+(label "GATE_C" (at 127 213.36 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "dfe47c3d-5ec1-5536-b1f7-3e1a8f3f01d6"))
+(wire (pts (xy 132.08 203.2) (xy 134.62 203.2)) (stroke (width 0) (type default)) (uuid "1cea0293-4092-546d-a590-85315228db11"))
+(label "+24V_C_IN" (at 134.62 203.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "13e20364-288f-555d-b551-f3286e324b90"))
+(wire (pts (xy 121.92 203.2) (xy 119.38 203.2)) (stroke (width 0) (type default)) (uuid "1944acf3-590d-5c00-aae8-d41adc8b4d23"))
+(label "+24V_C" (at 119.38 203.2 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "613744ec-32fc-5abe-8b25-e7171e250862"))
+(symbol (lib_id "Transistor_FET:Q_NMOS_GDS") (at 162.56 205.74 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3b5cf126-239f-5669-96c6-64c777890e69")
+(property "Reference" "Q8" (at 157.48 199.39 90) (effects (font (size 1.27 1.27))))
+(property "Value" "HSU6040" (at 167.64 199.39 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 162.56 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 162.56 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 162.56 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 162.56 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 162.56 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C508793" (at 162.56 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 162.56 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "60V・112A・約 5 mΩ。電源入力・非常停止基板と同じ部品。段ごとに 3 個並列。Basic に同じ働き（大電流）がないため Extended" (at 162.56 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C508793" (at 162.56 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "f37e380d-431d-51a5-ac3b-73eadd0c8282"))
+(pin "2" (uuid "93fbf678-c782-5215-8488-843bf965fd19"))
+(pin "3" (uuid "a4542746-766e-5350-b04e-dc316ceda373"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "Q8") (unit 1)))))
+(wire (pts (xy 162.56 210.82) (xy 162.56 213.36)) (stroke (width 0) (type default)) (uuid "174a3394-d7f9-56fd-bd9a-702f363b78b7"))
+(label "GATE_C" (at 162.56 213.36 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "db272aa1-6373-565e-86cd-20c90cd7d8fa"))
+(wire (pts (xy 167.64 203.2) (xy 170.18 203.2)) (stroke (width 0) (type default)) (uuid "aeba0c79-a7a7-5f65-91a0-f5d544203f6b"))
+(label "+24V_C_IN" (at 170.18 203.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "a938575a-cebd-5e56-9edd-79b403f46860"))
+(wire (pts (xy 157.48 203.2) (xy 154.94 203.2)) (stroke (width 0) (type default)) (uuid "1cbdca57-5efd-5725-8c95-f0eee67f4426"))
+(label "+24V_C" (at 154.94 203.2 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4c5b051d-cc16-5d24-844c-55247279526e"))
+(symbol (lib_id "Transistor_FET:Q_NMOS_GDS") (at 198.12 205.74 90) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "c17aca70-c1f4-554f-9ed4-5db7f90c0e8b")
+(property "Reference" "Q9" (at 193.04 199.39 90) (effects (font (size 1.27 1.27))))
+(property "Value" "HSU6040" (at 203.2 199.39 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Package_TO_SOT_SMD:TO-252-2" (at 198.12 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 198.12 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 198.12 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 198.12 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 198.12 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C508793" (at 198.12 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 198.12 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "60V・112A・約 5 mΩ。電源入力・非常停止基板と同じ部品。段ごとに 3 個並列。Basic に同じ働き（大電流）がないため Extended" (at 198.12 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C508793" (at 198.12 205.74 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "5b2f9234-21d2-51b3-ab19-d23cec54b471"))
+(pin "2" (uuid "d20ffb42-9cdf-5aaa-9586-920b970d18f7"))
+(pin "3" (uuid "071627db-3101-55a3-85bb-958552434781"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "Q9") (unit 1)))))
+(wire (pts (xy 198.12 210.82) (xy 198.12 213.36)) (stroke (width 0) (type default)) (uuid "0bd48a41-736d-5d85-bed3-70fd213ae401"))
+(label "GATE_C" (at 198.12 213.36 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4ef73c20-e59c-5cea-9207-5bfea5e0c151"))
+(wire (pts (xy 203.2 203.2) (xy 205.74 203.2)) (stroke (width 0) (type default)) (uuid "300e704b-21c1-513f-bb76-eb27510067fb"))
+(label "+24V_C_IN" (at 205.74 203.2 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "5d070ae2-b3a4-5fa8-941f-86ccc295848b"))
+(wire (pts (xy 193.04 203.2) (xy 190.5 203.2)) (stroke (width 0) (type default)) (uuid "ec689ca9-b157-5aec-ac01-ae10ad46d986"))
+(label "+24V_C" (at 190.5 203.2 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "7a41021e-ad54-5034-bd62-78032e989127"))
+(symbol (lib_id "Jumper:SolderJumper_2_Open") (at 162.56 187.96 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "847c677d-74e8-59c9-812c-d0e9e2a5e3f2")
+(property "Reference" "JP3" (at 162.56 184.15 0) (effects (font (size 1.27 1.27))))
+(property "Value" "BYPASS（電線でつなぐ）" (at 162.56 191.77 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TRT:Jumper_Bridge_Pad2.0x4.0mm_Gap1.6mm" (at 162.56 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 162.56 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 162.56 187.96 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "e2a2d73d-62ea-53b3-a38c-ef200eb37ec8"))
+(pin "2" (uuid "c4bd2e82-b92d-53bb-96cb-353c6d2ed2f8"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "JP3") (unit 1)))))
+(wire (pts (xy 158.75 187.96) (xy 156.21 187.96)) (stroke (width 0) (type default)) (uuid "8c73d236-b079-57d6-821c-95eff16f43de"))
+(label "+24V_C_IN" (at 156.21 187.96 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "08f7bc7d-6a2c-5335-b587-55f9014c9b26"))
+(wire (pts (xy 166.37 187.96) (xy 168.91 187.96)) (stroke (width 0) (type default)) (uuid "9328b991-6cff-5714-8824-ae94204132eb"))
+(label "+24V_C" (at 168.91 187.96 0) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "1a8821e5-0b80-54f2-a967-1c12110a7c00"))
+(symbol (lib_id "Device:D_Zener") (at 241.3 218.44 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "3f69fffa-0fb4-5be8-82de-65e370a976dc")
+(property "Reference" "D3" (at 246.38 217.17 90) (effects (font (size 1.27 1.27))))
+(property "Value" "SMCJ28A" (at 246.38 219.71 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Diode_SMD:D_SMC" (at 241.3 218.44 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 241.3 218.44 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 241.3 218.44 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 241.3 218.44 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 241.3 218.44 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C406213" (at 241.3 218.44 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 241.3 218.44 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "1 番＝カソード（＋側）。Basic に同じ働きがないため Extended" (at 241.3 218.44 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C406213" (at 241.3 218.44 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "d5b89603-f92e-5a61-8975-49d18b7ddeb3"))
+(pin "2" (uuid "7217b67b-5655-5075-9ddb-dd3334063fd3"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "D3") (unit 1)))))
+(wire (pts (xy 241.3 214.63) (xy 241.3 212.09)) (stroke (width 0) (type default)) (uuid "676dccb3-dd32-5ed3-b7a5-99bb7524c933"))
+(label "+24V_C" (at 241.3 212.09 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "f0838308-fac2-58c8-988d-94205d8541c9"))
+(wire (pts (xy 241.3 222.25) (xy 241.3 224.79)) (stroke (width 0) (type default)) (uuid "823f15b6-612c-5edb-ad95-20d323ba5b8e"))
+(label "GND" (at 241.3 224.79 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "f0c6f011-012d-5afd-b5c5-79bc54e43014"))
+(symbol (lib_id "Device:C_Polarized") (at 266.7 218.44 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "bca2d7d0-1324-5900-a74b-8bf316b4194d")
+(property "Reference" "C6" (at 271.78 217.17 0) (effects (font (size 1.27 1.27))))
+(property "Value" "1000u 50V ルビコン PX 12.5x25（寝かせる）" (at 271.78 219.71 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TRT:CP_Lying_D12.5mm_L25.0mm_P5.00mm" (at 266.7 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 266.7 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 266.7 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "手" (at 266.7 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "秋月電子通商" (at 266.7 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "113081" (at 266.7 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "—" (at 266.7 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "裏に寝かせて付ける。足を曲げる前に向き（＋）を確かめる。φ16 の ZLH（108442）では裏の幅（x 16.5〜64.0）に 3 つ入らないため φ12.5 の PX にした" (at 266.7 218.44 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "a815eecb-f134-5e4b-943a-75338e7f980b"))
+(pin "2" (uuid "33e69367-7c1e-5491-adeb-cdceddabd2aa"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "C6") (unit 1)))))
+(wire (pts (xy 266.7 214.63) (xy 266.7 212.09)) (stroke (width 0) (type default)) (uuid "bcf113e1-8eff-5c01-9047-f82cc8695a9b"))
+(label "+24V_C" (at 266.7 212.09 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "be455a95-3abf-5297-8328-ee90edd412ee"))
+(wire (pts (xy 266.7 222.25) (xy 266.7 224.79)) (stroke (width 0) (type default)) (uuid "fa91db0c-f9ac-543c-ba9f-05ef3d851b68"))
+(label "GND" (at 266.7 224.79 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "676b939d-b3c7-5ada-9b84-2764ba754fcd"))
+(symbol (lib_id "Device:LED") (at 297.18 213.36 270) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8fadb9a4-2a22-5081-93d7-137d5e7fed68")
+(property "Reference" "D6" (at 302.26 212.09 90) (effects (font (size 1.27 1.27))))
+(property "Value" "C（緑）" (at 302.26 214.63 90) (effects (font (size 1.27 1.27))))
+(property "Footprint" "LED_SMD:LED_0805_2012Metric" (at 297.18 213.36 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 297.18 213.36 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 297.18 213.36 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 297.18 213.36 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 297.18 213.36 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C2297" (at 297.18 213.36 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Basic" (at 297.18 213.36 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "段の通電。パネルの覗き穴から見る" (at 297.18 213.36 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C2297" (at 297.18 213.36 90) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "5f0148c5-4ca3-542c-b323-d3c1875110e8"))
+(pin "2" (uuid "a2e40c49-3988-5c18-b50d-c8d1755594c8"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "D6") (unit 1)))))
+(wire (pts (xy 297.18 217.17) (xy 297.18 219.71)) (stroke (width 0) (type default)) (uuid "9e8c133a-f806-507f-8f10-9376202fff04"))
+(label "+24V_C" (at 297.18 219.71 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "509c236f-fc4c-5036-b523-b91ded803b57"))
+(wire (pts (xy 297.18 209.55) (xy 297.18 207.01)) (stroke (width 0) (type default)) (uuid "d9056f0d-69ea-5643-97e0-805319dd77f6"))
+(label "LED_C" (at 297.18 207.01 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "7d2f71c5-0f2d-52f0-ba5f-e9e5491fcb93"))
+(symbol (lib_id "Device:R") (at 297.18 233.68 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "d83ed622-8a56-5cbb-a5ea-bdd99903c2f7")
+(property "Reference" "R3" (at 302.26 232.41 0) (effects (font (size 1.27 1.27))))
+(property "Value" "10k" (at 302.26 234.95 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 297.18 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 297.18 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 297.18 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 297.18 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 297.18 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C25804" (at 297.18 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Basic" (at 297.18 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "LED 用（約 2 mA）" (at 297.18 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C25804" (at 297.18 233.68 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "5d456171-aa48-568d-a6b9-898c9707cfd3"))
+(pin "2" (uuid "c43e6b43-4eab-5794-ac44-51c67f6c69b2"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "R3") (unit 1)))))
+(wire (pts (xy 297.18 229.87) (xy 297.18 227.33)) (stroke (width 0) (type default)) (uuid "913dc72f-cd0e-5518-a83e-f1ecb6a6c5d4"))
+(label "LED_C" (at 297.18 227.33 90) (effects (font (size 1.27 1.27)) (justify left bottom)) (uuid "ffadf37f-a740-5f7a-b7c6-cb8744633807"))
+(wire (pts (xy 297.18 237.49) (xy 297.18 240.03)) (stroke (width 0) (type default)) (uuid "446f874d-e897-5449-b36c-a01cfb601890"))
+(label "GND" (at 297.18 240.03 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "50cdbb4d-2d33-5c36-ad9d-a0e27ff5e8de"))
+(symbol (lib_id "Connector:TestPoint") (at 50.8 241.3 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "ae9b88d3-edd8-5f8d-9048-e4997fd2971b")
+(property "Reference" "TP5" (at 50.8 236.22 0) (effects (font (size 1.27 1.27))))
+(property "Value" "C IN" (at 50.8 246.38 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 50.8 241.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 50.8 241.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 50.8 241.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "f87ec518-aab4-52f6-bbe7-2bbf319f7dee"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "TP5") (unit 1)))))
+(wire (pts (xy 50.8 241.3) (xy 50.8 243.84)) (stroke (width 0) (type default)) (uuid "0fd4da80-fc82-5451-adeb-2954fdbdcabc"))
+(label "+24V_C_IN" (at 50.8 243.84 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b797ba91-b9b8-5d48-b0ef-a0f06701ecc6"))
+(symbol (lib_id "Connector:TestPoint") (at 220.98 241.3 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "1f8b90db-5f97-584a-8b93-59bc6346f6f3")
+(property "Reference" "TP6" (at 220.98 236.22 0) (effects (font (size 1.27 1.27))))
+(property "Value" "C OUT" (at 220.98 246.38 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 220.98 241.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 220.98 241.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 220.98 241.3 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "552ce0b4-eae8-593c-9cf3-83661ddeb0e9"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "TP6") (unit 1)))))
+(wire (pts (xy 220.98 241.3) (xy 220.98 243.84)) (stroke (width 0) (type default)) (uuid "0cce61b4-8dda-58e7-a560-1ca6b3c1633a"))
+(label "+24V_C" (at 220.98 243.84 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "66bed253-dc85-5106-af35-c919aea79363"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 335.28 198.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "393d6662-9e39-5a64-8401-01674e2f0aea")
+(property "Reference" "J11" (at 335.28 194.31 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 11" (at 335.28 203.2 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 335.28 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 335.28 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 335.28 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 335.28 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 335.28 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 335.28 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 335.28 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 335.28 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 335.28 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "f8fa6434-f824-52b8-9cd2-cab2cd630bf0"))
+(pin "2" (uuid "af08873e-026b-5247-bb01-9b75ed22ecc0"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J11") (unit 1)))))
+(wire (pts (xy 330.2 198.12) (xy 327.66 198.12)) (stroke (width 0) (type default)) (uuid "67ac6073-1afc-5acc-bc0a-38c6ba82a997"))
+(label "GND" (at 327.66 198.12 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e3725ec8-27a3-54d3-b2d5-2d430f7f6cd2"))
+(wire (pts (xy 330.2 200.66) (xy 327.66 200.66)) (stroke (width 0) (type default)) (uuid "5a51e53c-8bab-5da2-934f-80b57c97362d"))
+(label "+24V_C" (at 327.66 200.66 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "baebb480-eaae-5747-aa6d-3f1260d98656"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 358.14 198.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "6305d837-af2b-5af9-a11e-d6f465298895")
+(property "Reference" "J12" (at 358.14 194.31 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 12" (at 358.14 203.2 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 358.14 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 358.14 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 358.14 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 358.14 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 358.14 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 358.14 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 358.14 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 358.14 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 358.14 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "3bba9bd0-395a-5f80-a906-c8339c5c037b"))
+(pin "2" (uuid "b78ca0c2-bc11-58a4-b317-bfdf9f8d6052"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J12") (unit 1)))))
+(wire (pts (xy 353.06 198.12) (xy 350.52 198.12)) (stroke (width 0) (type default)) (uuid "ff756b4d-2151-59b7-a855-f031f0d10e82"))
+(label "GND" (at 350.52 198.12 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "971291f2-c2b1-5219-af2b-6e46d58804ed"))
+(wire (pts (xy 353.06 200.66) (xy 350.52 200.66)) (stroke (width 0) (type default)) (uuid "d650a8ba-23d2-5572-ac7e-c458ae0b2109"))
+(label "+24V_C" (at 350.52 200.66 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4920bb3f-d1dd-5204-a012-616ad5f5a765"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 381 198.12 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "8fa229d5-b2ca-5138-9106-20e7eeedd8fb")
+(property "Reference" "J13" (at 381 194.31 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 13" (at 381 203.2 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 381 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 381 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 381 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 381 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 381 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 381 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 381 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 381 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 381 198.12 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "fc28cc72-1fc3-5c09-a80c-34e0166e5ca4"))
+(pin "2" (uuid "8e89ff47-0417-56a6-a1a4-0c613d445490"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J13") (unit 1)))))
+(wire (pts (xy 375.92 198.12) (xy 373.38 198.12)) (stroke (width 0) (type default)) (uuid "2414181d-6050-5b22-8e23-e885b4c097c1"))
+(label "GND" (at 373.38 198.12 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "b078cbf2-4c60-5cd6-a290-83df52a0d036"))
+(wire (pts (xy 375.92 200.66) (xy 373.38 200.66)) (stroke (width 0) (type default)) (uuid "5f007054-d171-5407-9216-10e7eabd8e7f"))
+(label "+24V_C" (at 373.38 200.66 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "e8f08b7c-0151-5870-b401-0f27f78fb103"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 335.28 220.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "fcd551ca-2946-50d0-83d3-4474344b3b73")
+(property "Reference" "J14" (at 335.28 217.17 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 14" (at 335.28 226.06 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 335.28 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 335.28 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 335.28 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 335.28 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 335.28 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 335.28 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 335.28 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 335.28 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 335.28 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "6151c00e-e09c-55f4-9ec5-58b797b5089f"))
+(pin "2" (uuid "30d5072f-cc9c-5d8f-9511-2d2ce5b32fe4"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J14") (unit 1)))))
+(wire (pts (xy 330.2 220.98) (xy 327.66 220.98)) (stroke (width 0) (type default)) (uuid "ee447f8b-7319-56e7-8832-c5b797a39a68"))
+(label "GND" (at 327.66 220.98 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4b4eaf95-2e2d-53fa-ae91-ff4e7252611e"))
+(wire (pts (xy 330.2 223.52) (xy 327.66 223.52)) (stroke (width 0) (type default)) (uuid "9adc76d0-8588-5806-9507-6127feedddd2"))
+(label "+24V_C" (at 327.66 223.52 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "6be9f9d3-5b1f-5c53-a61e-d25841d36d0e"))
+(symbol (lib_id "Connector_Generic:Conn_01x02") (at 358.14 220.98 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4c2dbaa4-84d5-5cfe-be44-a99f41eeb82b")
+(property "Reference" "J15" (at 358.14 217.17 0) (effects (font (size 1.27 1.27))))
+(property "Value" "口 15" (at 358.14 226.06 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "Connector_AMASS:AMASS_XT30UPB-F_1x02_P5.0mm_Vertical" (at 358.14 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 358.14 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 358.14 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "実装" "PCBA" (at 358.14 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "購入先" "JLCPCB" (at 358.14 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "番号" "C108769" (at 358.14 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "区分" "Extended" (at 358.14 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "メモ" "Basic になし。1 番＝−（面取り側）。JLCPCB の部品データは 1＝＋なので CPL で対応を入れかえる" (at 358.14 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "LCSC" "C108769" (at 358.14 220.98 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "b856ceb9-d813-5b21-9bde-02c4a36396db"))
+(pin "2" (uuid "c6875004-a4c3-5a2e-b00f-b5c616882a1b"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "J15") (unit 1)))))
+(wire (pts (xy 353.06 220.98) (xy 350.52 220.98)) (stroke (width 0) (type default)) (uuid "1a8fa9cb-a72b-5b71-b2be-6c7ed30bf755"))
+(label "GND" (at 350.52 220.98 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "516cbfa1-bbea-5778-a025-f0b7bc104801"))
+(wire (pts (xy 353.06 223.52) (xy 350.52 223.52)) (stroke (width 0) (type default)) (uuid "5cfc7eb5-3a0e-5fc2-9264-54ae1737f19c"))
+(label "+24V_C" (at 350.52 223.52 180) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "a56e9e2f-69ad-5c5a-86c7-c865e9e9df0a"))
+(text "XT コネクタは 1 番＝−（面取り側）、2 番＝＋。口の番号 1〜15 は仕様の割り当て表どおり（座標表の XT30_n とは違う）" (exclude_from_sim no) (at 20.32 256.54 0) (effects (font (size 1.8 1.8)) (justify left bottom)) (uuid "f910a067-ef03-53ef-8415-c7833f4c4c53"))
+(symbol (lib_id "Connector:TestPoint") (at 190.5 284.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "9abe1130-f42e-5179-8063-bd78a2d1673e")
+(property "Reference" "TP7" (at 190.5 279.4 0) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 190.5 289.56 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 190.5 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 190.5 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 190.5 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "32a90c46-98ed-5903-8ff9-0bcde200b7c9"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "TP7") (unit 1)))))
+(wire (pts (xy 190.5 284.48) (xy 190.5 287.02)) (stroke (width 0) (type default)) (uuid "94197c8a-89ee-567d-aa77-ce3f271db10e"))
+(label "GND" (at 190.5 287.02 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "d4816f11-db70-51ac-a3fc-89f67b34a111"))
+(symbol (lib_id "Connector:TestPoint") (at 205.74 284.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "54ba9940-860d-58a9-8b47-2b6f159883f9")
+(property "Reference" "TP8" (at 205.74 279.4 0) (effects (font (size 1.27 1.27))))
+(property "Value" "GND" (at 205.74 289.56 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "TestPoint:TestPoint_THTPad_D2.0mm_Drill1.0mm" (at 205.74 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 205.74 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 205.74 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "4c76ccf3-26ca-50be-b9c4-e1a214a3ec75"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "TP8") (unit 1)))))
+(wire (pts (xy 205.74 284.48) (xy 205.74 287.02)) (stroke (width 0) (type default)) (uuid "8d9aada0-c90b-5f79-b59c-fde943e93142"))
+(label "GND" (at 205.74 287.02 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "4834bc2c-4d5d-5a5e-bcca-abe01e440d18"))
+(symbol (lib_id "Mechanical:MountingHole") (at 226.06 284.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "f2d10643-1915-5326-835a-e9d0650c59b6")
+(property "Reference" "H1" (at 226.06 280.67 0) (effects (font (size 1.27 1.27))))
+(property "Value" "M3" (at 226.06 288.29 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 226.06 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 226.06 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 226.06 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "H1") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 236.22 284.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "166663d5-d160-5594-8e39-57ebfc70fe9b")
+(property "Reference" "H2" (at 236.22 280.67 0) (effects (font (size 1.27 1.27))))
+(property "Value" "M3" (at 236.22 288.29 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 236.22 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 236.22 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 236.22 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "H2") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 246.38 284.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "020d6af9-85bc-5fa2-97ff-48af94e67f7c")
+(property "Reference" "H3" (at 246.38 280.67 0) (effects (font (size 1.27 1.27))))
+(property "Value" "M3" (at 246.38 288.29 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 246.38 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 246.38 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 246.38 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "H3") (unit 1)))))
+(symbol (lib_id "Mechanical:MountingHole") (at 256.54 284.48 0) (unit 1) (exclude_from_sim no) (in_bom no) (on_board yes) (dnp no) (uuid "7676d842-968c-5b6a-9543-a02d04173fe9")
+(property "Reference" "H4" (at 256.54 280.67 0) (effects (font (size 1.27 1.27))))
+(property "Value" "M3" (at 256.54 288.29 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "MountingHole:MountingHole_3.2mm_M3" (at 256.54 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 256.54 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 256.54 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "H4") (unit 1)))))
+(symbol (lib_id "power:PWR_FLAG") (at 27.94 284.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "082bd358-32b8-5920-836d-e2f6d0f690ef")
+(property "Reference" "#FLG01" (at 27.94 280.67 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PWR_FLAG" (at 27.94 288.29 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 27.94 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 27.94 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 27.94 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "788e9e08-18aa-516f-9d5a-0570877247b5"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "#FLG01") (unit 1)))))
+(wire (pts (xy 27.94 284.48) (xy 27.94 287.02)) (stroke (width 0) (type default)) (uuid "89783875-1d72-553c-8f25-0a3820a3b747"))
+(label "GND" (at 27.94 287.02 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "976c3c20-5855-5bb9-a4ea-98e138f4adb4"))
+(symbol (lib_id "power:PWR_FLAG") (at 43.18 284.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "31f6b5cb-d164-5478-89b4-07ee691c5add")
+(property "Reference" "#FLG02" (at 43.18 280.67 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PWR_FLAG" (at 43.18 288.29 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 43.18 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 43.18 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 43.18 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "3133b7b0-de0b-59da-a85c-9890acbc02ed"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "#FLG02") (unit 1)))))
+(wire (pts (xy 43.18 284.48) (xy 43.18 287.02)) (stroke (width 0) (type default)) (uuid "cc203c76-53e8-5305-8f67-acbcdc31cd0e"))
+(label "+24V_A_IN" (at 43.18 287.02 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "75a32145-885e-5d86-bb19-5267e26a043e"))
+(symbol (lib_id "power:PWR_FLAG") (at 58.42 284.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "0208fb38-0298-5c3f-8002-ca3d07ddbc7e")
+(property "Reference" "#FLG03" (at 58.42 280.67 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PWR_FLAG" (at 58.42 288.29 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 58.42 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 58.42 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 58.42 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "1be869be-b9c3-5061-8fc7-e9a5ff14dcf3"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "#FLG03") (unit 1)))))
+(wire (pts (xy 58.42 284.48) (xy 58.42 287.02)) (stroke (width 0) (type default)) (uuid "dbcd1551-dce8-56bf-b10f-ce8b4327c730"))
+(label "+24V_B_IN" (at 58.42 287.02 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "1c860304-e82c-5443-89f1-3846925786d2"))
+(symbol (lib_id "power:PWR_FLAG") (at 73.66 284.48 0) (unit 1) (exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no) (uuid "4223374b-0a25-5f69-89c9-ac4bf125b5a5")
+(property "Reference" "#FLG04" (at 73.66 280.67 0) (effects (font (size 1.27 1.27))))
+(property "Value" "PWR_FLAG" (at 73.66 288.29 0) (effects (font (size 1.27 1.27))))
+(property "Footprint" "" (at 73.66 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Datasheet" "" (at 73.66 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(property "Description" "" (at 73.66 284.48 0) (effects (font (size 1.27 1.27)) (hide yes)))
+(pin "1" (uuid "d0f720da-42e2-5e6a-ac85-0b76f1628210"))
+(instances (project "TR-2_24V分配基板_v1" (path "/37f472d5-c98a-54fa-9a2d-eb6dbe44d69c" (reference "#FLG04") (unit 1)))))
+(wire (pts (xy 73.66 284.48) (xy 73.66 287.02)) (stroke (width 0) (type default)) (uuid "f1c02596-10fe-5f1c-b0d7-fab17837d437"))
+(label "+24V_C_IN" (at 73.66 287.02 270) (effects (font (size 1.27 1.27)) (justify right bottom)) (uuid "3178bd9d-5ae7-5dd3-b297-3d49230c1def"))
+(sheet_instances (path "/" (page "1")))
+(embedded_fonts no))

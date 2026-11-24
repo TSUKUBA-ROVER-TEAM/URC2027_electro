@@ -1,0 +1,4 @@
+(fp_lib_table
+  (version 7)
+  (lib (name "TRT")(type "KiCad")(uri "${KIPRJMOD}/TRT.pretty")(options "")(descr "T.R.T の自作フットプリント"))
+)
